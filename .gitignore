@@ -22,4 +22,7 @@ yarn-debug.log*
 yarn-error.log*
 
 Backend
+!.env.example
+!.env.sample
+!.env.template
 config.bat
